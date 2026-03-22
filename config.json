@@ -1,0 +1,38 @@
+{
+  "whisper": {
+    "model_size": "small",
+    "model_directory": null,
+    "device": "auto",
+    "compute_type": "auto",
+    "language": "en"
+  },
+  "groq": {
+    "api_key": "YOUR_GROQ_API_KEY_GOES_HERE_OR_IN_ENV",
+    "model": "openai/gpt-oss-20b",
+    "max_completion_tokens": 8192,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "reasoning_effort": "medium",
+    "timeout": 30,
+    "stream": true
+  },
+  "audio": {
+    "max_duration": 300,
+    "sample_rate": 16000,
+    "chunk_size": 1024,
+    "max_file_size": 52428800
+  },
+  "server": {
+    "host": "0.0.0.0",
+    "port": 5000,
+    "debug": false,
+    "max_content_length": 104857600,
+    "secret_key": "A_STRONG_RANDOM_SECRET_KEY_GOES_HERE_OR_IN_ENV"
+  },
+  "processing": {
+    "max_workers": 8,
+    "cleanup_interval": 300,
+    "task_timeout": 60,
+    "max_results_cache": 50
+  }
+}
